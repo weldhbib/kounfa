@@ -11,14 +11,17 @@
 <div class="stripe" aria-hidden="true"></div>
 <section id="coupes"><h2 class="w">Nos coupes</h2><div class="g"><figure><img src="images/photo2.jpg" alt="Dégradé bas" loading="lazy"><figcaption>Dégradé bas</figcaption></figure><figure><img src="images/photo3.jpg" alt="Coiffé sur le côté" loading="lazy"><figcaption>Coiffé sur le côté</figcaption></figure><figure><img src="images/photo4.jpg" alt="Mulet dégradé et mèches" loading="lazy"><figcaption>Mulet dégradé et mèches</figcaption></figure><figure><img src="images/photo5.jpg" alt="Tresses et tracé" loading="lazy"><figcaption>Tresses et tracé</figcaption></figure><figure><img src="images/photo6.jpg" alt="Finitions au rasoir" loading="lazy"><figcaption>Finitions au rasoir</figcaption></figure><figure><img src="images/photo7.jpg" alt="Nos outils" loading="lazy"><figcaption>Nos outils</figcaption></figure></div></section>
 <section class="w" id="rdv"><h2>Réserver</h2><div class="r">
-<label>Votre nom<input id="n" autocomplete="name"></label>
+<label>Votre nom<input id="n" autocomplete="name" required></label>
+<label>Téléphone<input id="p" type="tel" autocomplete="tel" placeholder="Ex. 25 900 001" required></label>
 <label>Coiffeur<select id="k"><option>Hama</option><option>Djapa</option><option>Bilel</option><option>Haythem</option><option value="">N’importe lequel</option></select></label>
 <label>Coupe<select id="c"><option>Dégradé bas</option><option>Coiffé sur le côté</option><option>Mulet dégradé</option><option>Tresses et tracé</option><option>Barbe</option><option>À voir au salon</option></select></label>
 <label>Jour<input id="d" type="date"></label><label>Heure<select id="h"></select></label></div>
-<div class="act"><a class="b f" id="go" target="_blank" rel="noopener" href="https://wa.me/21625900001">Envoyer sur WhatsApp</a></div>
+<div class="act"><button class="b f" id="go" type="button">Envoyer sur WhatsApp</button></div>
 <p id="m" aria-live="polite">Le salon confirme le rendez-vous par message.</p></section>
 <section id="echo"><h2>Coiffeurs depuis toujours</h2><div class="bb"><img class="e" src="images/photo8.jpg" alt="Dessin humoristique façon échographie : un bébé coupe les cheveux d’un autre"></div></section>
 <div id="bar"><a href="#coupes">Coupes</a><a href="tel:+21625900001">Appeler</a><a href="#rdv">Réserver</a></div>
 <footer><div class="w"><h2>Passez nous voir</h2><p>20 rue de l’Environnement, Megrine 2024<br>Fermeture à 22:00<br>25 900 001</p>
 <div class="act"><a class="b f" href="https://www.google.com/maps/search/?api=1&query=Q6GG%2B9F+Megrine" target="_blank" rel="noopener">Itinéraire</a><a class="b" href="tel:+21625900001">Appeler le salon</a></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
 <script src="script.js"></script></body></html>

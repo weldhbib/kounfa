@@ -39,3 +39,5 @@ figcaption{bottom:80px;text-align:center}
 .bb::after{content:"";position:absolute;left:0;right:0;height:18%;background:linear-gradient(transparent,#fff2,transparent);animation:scan 3.5s linear infinite}
 @keyframes float{50%{transform:scale(1.03) translateY(-.8%)}}@keyframes snip{50%{transform:rotate(3deg) translateY(.6%)}}@keyframes scan{from{top:-18%}to{top:100%}}
 @media(prefers-reduced-motion:reduce){.bb img,.bb::after{animation:none!important}}
+
+button.b{font:inherit;cursor:pointer}#m{margin-top:14px}
